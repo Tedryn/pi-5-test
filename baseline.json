@@ -1,0 +1,9 @@
+{
+  "model": "vc_gencmd_",
+  "os": "Debian GNU/Linux 12 (bookworm)",
+  "kernel": "6.12.115+rpt-rpi-2712",
+  "cpuinfo": "CPU(s):                                  4\nOn-line CPU(s) list:                     0-3\nModel name:                              Cortex-A76\nCPU(s) scaling MHz:                      100%\nCPU max MHz:                             2400.0000",
+  "ram": "Mem:           7.9Gi       301Mi       4.1Gi        13Mi       3.6Gi       7.6Gi",
+  "temp_c": "temp=47.7'C",
+  "disk": "/dev/mmcblk0p2  117G   13G   99G  12% /"
+}

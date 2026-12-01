@@ -1,0 +1,75 @@
+[21:55:58] ===== qwen35-0.8b-bf16: have 0/4, need ['test1_sysadmin', 'test2_python_temp', 'test3_data_analysis', 'test4_home_automation'] =====
+SSH ERROR: 
+[21:56:35] qwen35-0.8b-bf16 ready (29s)
+[21:56:35] --- test1_sysadmin ---
+[21:56:36]   test1_sysadmin attempt 1 failed (HTTP 400)
+[21:56:51]   test1_sysadmin attempt 2 failed (HTTP 400)
+[21:57:06]   test1_sysadmin attempt 3 failed (HTTP 400)
+[21:57:21] --- test2_python_temp ---
+[21:57:22]   test2_python_temp attempt 1 failed (HTTP 400)
+[21:57:37]   test2_python_temp attempt 2 failed (HTTP 400)
+[21:57:52]   test2_python_temp attempt 3 failed (HTTP 400)
+[21:58:07] --- test3_data_analysis ---
+[21:58:07]   test3_data_analysis attempt 1 failed (HTTP 400)
+[21:58:22]   test3_data_analysis attempt 2 failed (HTTP 400)
+[21:58:38]   test3_data_analysis attempt 3 failed (HTTP 400)
+[21:58:53] --- test4_home_automation ---
+[21:58:53]   test4_home_automation attempt 1 failed (HTTP 400)
+[21:59:08]   test4_home_automation attempt 2 failed (HTTP 400)
+[21:59:23]   test4_home_automation attempt 3 failed (HTTP 400)
+[21:59:38] DONE qwen35-0.8b-bf16: 0/4 tests on file total
+[21:59:40] cooldown: baseline temp=47.7
+[22:00:03]   cooldown 20s: temp=48.8C load=0.03
+[22:00:24]   cooldown 42s: temp=47.7C load=0.02
+[22:00:46]   cooldown 64s: temp=48.8C load=0.16
+[22:00:46] ===== qwen35-2b-q8: have 0/4, need ['test1_sysadmin', 'test2_python_temp', 'test3_data_analysis', 'test4_home_automation'] =====
+SSH ERROR: 
+[22:01:33] qwen35-2b-q8 ready (39s)
+[22:01:33] --- test1_sysadmin ---
+[22:01:33]   test1_sysadmin attempt 1 failed (HTTP 400)
+[22:01:48]   test1_sysadmin attempt 2 failed (HTTP 400)
+[22:02:04]   test1_sysadmin attempt 3 failed (HTTP 400)
+[22:02:19] --- test2_python_temp ---
+[22:02:19]   test2_python_temp attempt 1 failed (HTTP 400)
+[22:02:34]   test2_python_temp attempt 2 failed (HTTP 400)
+[22:02:49]   test2_python_temp attempt 3 failed (HTTP 400)
+[22:03:04] --- test3_data_analysis ---
+[22:03:04]   test3_data_analysis attempt 1 failed (HTTP 400)
+[22:03:20]   test3_data_analysis attempt 2 failed (HTTP 400)
+[22:03:36]   test3_data_analysis attempt 3 failed (HTTP 400)
+[22:03:51] --- test4_home_automation ---
+[22:03:51]   test4_home_automation attempt 1 failed (HTTP 400)
+[22:04:06]   test4_home_automation attempt 2 failed (HTTP 400)
+[22:04:21]   test4_home_automation attempt 3 failed (HTTP 400)
+[22:04:36] DONE qwen35-2b-q8: 0/4 tests on file total
+[22:04:37] cooldown: baseline temp=47.7
+[22:04:59]   cooldown 20s: temp=49.9C load=0.10
+[22:05:21]   cooldown 42s: temp=49.4C load=0.06
+[22:05:43]   cooldown 64s: temp=48.8C load=0.04
+[22:05:43] ===== gemma4-e2b-iq4xs: have 0/4, need nothing =====
+[22:05:43] ===== qwen35-4b-q4km: have 0/4, need ['test1_sysadmin', 'test2_python_temp', 'test3_data_analysis', 'test4_home_automation'] =====
+SSH ERROR: 
+[22:06:45] qwen35-4b-q4km ready (55s)
+[22:06:45] --- test1_sysadmin ---
+[22:06:45]   test1_sysadmin attempt 1 failed (HTTP 400)
+[22:07:00]   test1_sysadmin attempt 2 failed (HTTP 400)
+[22:07:16]   test1_sysadmin attempt 3 failed (HTTP 400)
+[22:07:31] --- test2_python_temp ---
+[22:07:31]   test2_python_temp attempt 1 failed (HTTP 400)
+[22:07:46]   test2_python_temp attempt 2 failed (HTTP 400)
+[22:08:01]   test2_python_temp attempt 3 failed (HTTP 400)
+[22:08:16] --- test3_data_analysis ---
+[22:08:16]   test3_data_analysis attempt 1 failed (HTTP 400)
+[22:08:32]   test3_data_analysis attempt 2 failed (HTTP 400)
+[22:08:47]   test3_data_analysis attempt 3 failed (HTTP 400)
+[22:09:02] --- test4_home_automation ---
+[22:09:02]   test4_home_automation attempt 1 failed (HTTP 400)
+[22:09:17]   test4_home_automation attempt 2 failed (HTTP 400)
+[22:09:33]   test4_home_automation attempt 3 failed (HTTP 400)
+[22:09:48] DONE qwen35-4b-q4km: 0/4 tests on file total
+[22:09:48] cooldown: baseline temp=48.3
+[22:10:10]   cooldown 20s: temp=48.8C load=0.03
+[22:10:32]   cooldown 42s: temp=49.4C load=0.02
+[22:10:55]   cooldown 63s: temp=49.9C load=0.01
+SSH ERROR: 
+[22:10:57] ALL DONE. Results in models/all_results.json
